@@ -1,3 +1,5 @@
+**Welcome to the Coverett wiki!**
+
 Coverett - C library for interacting with HLAPI devices of the OpenComputers II mod.
 
 
