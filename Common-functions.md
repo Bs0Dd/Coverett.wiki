@@ -41,4 +41,4 @@ Returns device structure.
 
 ### list_t getMethods(device_t* device)
 Get methods list.
-Returns list of the type CO_METHODS or CO_ERROR.
+Returns list of the type `CO_METHODS` or `CO_ERROR`.
