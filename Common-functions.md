@@ -42,3 +42,7 @@ Returns device structure.
 ### list_t getMethods(device_t* device)
 Get methods list.
 Returns list of the type `CO_METHODS` or `CO_ERROR`.
+
+### result_t uniInvoke(device_t* dev, char* method, double* numvals, char** strvals, int total, cotypes_t* order)
+Invoke method manually.
+Returns structure with the type of `CO_BOOLEAN`, `CO_LIST`, `CO_VOID`, `CO_NUMBER`, `CO_STRING` or `CO_BYTES`.
