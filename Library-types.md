@@ -4,7 +4,7 @@ The library contains several types that the programmer will work with. Details o
 This is just shortcut for `FILE*` type. Used for the bus on which the controller is located.
 
 ## cotypes_t
-Type that takes values: `CO_ERROR`, `CO_BOOLEAN`, `CO_LIST`, `CO_VOID`, `CO_NUMBER`, `CO_STRING`, `CO_BYTES`, `CO_DEVICES`, `CO_METHODS`, `CO_SOUNDS`, `CO_DELETED`, `CO_OK`, `CO_NOFILE`, `CO_EMPTY`.
+Type that takes values: `CO_ERROR`, `CO_BOOLEAN`, `CO_LIST`, `CO_VOID`, `CO_NUMBER`, `CO_STRING`, `CO_BYTES`, `CO_DEVICES`, `CO_METHODS`, `CO_SOUNDS`, `CO_DELETED`, `CO_OK`, `CO_NOFILE`, `CO_EMPTY`.  
 Used to indicate the type of structure or for uniInvoke to set the parameter type.
 
 ## list_t
