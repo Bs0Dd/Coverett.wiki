@@ -10,7 +10,7 @@ Returns closing status.
 
 ### list_t getList(bus_t bus)
 Get devices list.  
-Returns list of type `LIST_LIST` or `LIST_ERROR`.
+Returns list of type `CO_LIST` or `CO_ERROR`.
 
 ### void deleteList(list_t* list)
 Delete list (free memory).
@@ -41,4 +41,4 @@ Returns device structure.
 
 ### list_t getMethods(device_t* device)
 Get methods list.
-Returns list of the type LIST_METHODS or LIST_ERROR.
+Returns list of the type CO_METHODS or CO_ERROR.
