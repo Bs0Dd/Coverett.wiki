@@ -44,7 +44,7 @@ Get methods list.
 Returns list of the type `CO_METHODS` or `CO_ERROR`.
 
 ### method_t* parseMethods(list_t list, int* meths)
-Parse methods list.
+Parse methods list (list of the type `CO_METHODS`).  
 Returns array of `method_t` structures or `NULL`.
 
 ### void deleteParsedMethods(method_t* methods, int meths)
