@@ -3,6 +3,7 @@ The library contains several types that the programmer will work with. Details o
 ## bus_t
 This is just shortcut for `FILE*` type. Used for the bus on which the controller is located.
 
+
 ## cotypes_t
 Type that takes values: `CO_ERROR`, `CO_BOOLEAN`, `CO_LIST`, `CO_VOID`, `CO_NUMBER`, `CO_STRING`, `CO_BYTES`, `CO_DEVICES`, `CO_METHODS`, `CO_SOUNDS`, `CO_DELETED`, `CO_OK`, `CO_NOFILE`, `CO_EMPTY`.  
 Used to indicate the type of structure or for uniInvoke to set the parameter type.
@@ -35,6 +36,28 @@ Structure:
 * const char* `devType` - type of the device with `oc2` prefix (except for the `robot`, since for some reason it does not have this prefix).
 * const char* `devId` - device ID, required for the controller to recognize the device.
 * bus_t `busPtr` - pointer to the bus, where this device is located.
+
+
+
+## method_t
+This type is a structure for device methods.
+
+Structure:
+* char* `name` - method name.
+* char* `returnType` - method return value type.
+* char* `description` - method description.
+* char* `returnValueDescription` - method return value description.
+* int `paramNum` - number of method parameters (and `parameters` length).
+* param_t* `parameters` - method parameters array.
+
+
+## param_t
+This type is a structure for method parameters. Used in method_t.
+
+Structure:
+* char* `name` - parameter name.
+* char* `description` - parameter description.
+* char* `type` - parameter variable type.
 
 
 ## result_t
