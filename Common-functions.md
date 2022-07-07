@@ -43,6 +43,13 @@ Returns device structure.
 Get methods list.  
 Returns list of the type `CO_METHODS` or `CO_ERROR`.
 
+### method_t* parseMethods(list_t list, int* meths)
+Parse methods list.
+Returns array of `method_t` structures or `NULL`.
+
+### void deleteParsedMethods(method_t* methods, int meths)
+Delete array of method_t structures (free memory).
+
 ### result_t uniInvoke(device_t* dev, char* method, double* numvals, char** strvals, int total, cotypes_t* order)
 Invoke method manually.  
 Returns structure with the type of `CO_BOOLEAN`, `CO_LIST`, `CO_VOID`, `CO_NUMBER`, `CO_STRING` or `CO_BYTES`.
